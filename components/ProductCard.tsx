@@ -1,3 +1,5 @@
+'use client'
+
 import Image from 'next/image'
 
 interface ProductCardProps {
@@ -9,7 +11,12 @@ interface ProductCardProps {
   rating?: number
 }
 
-export default function ProductCard({ name, brand, price, image, rating = 5 }: ProductCardProps) {
+export default function ProductCard({ id, name, brand, price, image, rating = 5 }: ProductCardProps) {
+  const handleAddToCart = () => {
+    // TODO: Implement add to cart functionality
+    console.log('Adding product to cart:', id)
+  }
+
   return (
     <div className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300">
       <div className="relative h-64 bg-gray-100">
@@ -22,7 +29,9 @@ export default function ProductCard({ name, brand, price, image, rating = 5 }: P
       </div>
       <div className="p-4">
         <p className="text-sm text-gray-500 mb-1">{brand}</p>
-        <h3 className="text-lg font-semibold text-gray-900 mb-2 line-clamp-2">{name}</h3>
+        <h3 className="text-lg font-semibold text-gray-900 mb-2 overflow-hidden" style={{ display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical' }}>
+          {name}
+        </h3>
         <div className="flex items-center mb-2">
           <div className="flex text-yellow-400">
             {[...Array(5)].map((_, i) => (
@@ -46,7 +55,10 @@ export default function ProductCard({ name, brand, price, image, rating = 5 }: P
         </div>
         <div className="flex items-center justify-between">
           <p className="text-xl font-bold text-primary-600">${price.toFixed(2)}</p>
-          <button className="bg-primary-600 text-white px-4 py-2 rounded-md hover:bg-primary-700 transition text-sm font-semibold">
+          <button 
+            onClick={handleAddToCart}
+            className="bg-primary-600 text-white px-4 py-2 rounded-md hover:bg-primary-700 transition text-sm font-semibold"
+          >
             Add to Cart
           </button>
         </div>
