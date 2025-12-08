@@ -23,6 +23,9 @@ export default function Header() {
             <Link href="/products" className="text-gray-700 hover:text-primary-600 transition">
               Products
             </Link>
+            <Link href="/services" className="text-gray-700 hover:text-primary-600 transition">
+              Services
+            </Link>
             <Link href="/brands" className="text-gray-700 hover:text-primary-600 transition">
               Brands
             </Link>
@@ -67,6 +70,9 @@ export default function Header() {
             </Link>
             <Link href="/products" className="block text-gray-700 hover:text-primary-600 transition py-2">
               Products
+            </Link>
+            <Link href="/services" className="block text-gray-700 hover:text-primary-600 transition py-2">
+              Services
             </Link>
             <Link href="/brands" className="block text-gray-700 hover:text-primary-600 transition py-2">
               Brands

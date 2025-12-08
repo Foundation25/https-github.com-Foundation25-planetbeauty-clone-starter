@@ -1,6 +1,6 @@
 # Planet Beauty Clone Starter
 
-A modern, responsive e-commerce starter template for a beauty products store, built with Next.js 14, React, TypeScript, and Tailwind CSS.
+A modern, responsive e-commerce and salon booking starter template for a beauty store, built with Next.js 14, React, TypeScript, and Tailwind CSS.
 
 ## Features
 
@@ -10,6 +10,8 @@ A modern, responsive e-commerce starter template for a beauty products store, bu
 - ⚡ Next.js 14 with App Router
 - 🔍 TypeScript for type safety
 - 🛍️ Product showcase components
+- 💇 Salon services and appointment booking
+- 👥 Stylist profiles and team showcase
 - 🎯 Easy to customize and extend
 
 ## Tech Stack
@@ -62,15 +64,21 @@ planetbeauty-clone-starter/
 ├── app/                    # Next.js app directory
 │   ├── layout.tsx         # Root layout component
 │   ├── page.tsx           # Home page
+│   ├── services/          # Services page
 │   └── globals.css        # Global styles
 ├── components/            # React components
 │   ├── Header.tsx         # Navigation header
 │   ├── Footer.tsx         # Footer component
 │   ├── Hero.tsx           # Hero section
 │   ├── ProductCard.tsx    # Product card component
-│   └── ProductGrid.tsx    # Product grid layout
+│   ├── ProductGrid.tsx    # Product grid layout
+│   ├── ServiceCard.tsx    # Service card component
+│   ├── ServiceGrid.tsx    # Service grid layout
+│   ├── StylistCard.tsx    # Stylist profile card
+│   └── BookingForm.tsx    # Appointment booking form
 ├── lib/                   # Utility functions and data
 │   ├── products.ts        # Sample product data
+│   ├── services.ts        # Sample services & stylist data
 │   └── utils.ts           # Helper functions
 ├── public/                # Static assets
 └── package.json           # Project dependencies
@@ -92,6 +100,40 @@ Edit the `lib/products.ts` file to add or modify products:
   rating: 5,
   category: 'Category',
   description: 'Product description'
+}
+```
+
+### Adding Services
+
+Edit the `lib/services.ts` file to add or modify salon services:
+
+```typescript
+{
+  id: 1,
+  name: 'Service Name',
+  category: 'Hair',
+  duration: 60,
+  price: 65.00,
+  description: 'Service description',
+  image: 'image-url',
+  popular: true
+}
+```
+
+### Adding Team Members
+
+Edit the `lib/services.ts` file to add or modify stylists:
+
+```typescript
+{
+  id: 1,
+  name: 'Stylist Name',
+  title: 'Master Stylist',
+  specialties: ['Color', 'Cutting'],
+  image: 'image-url',
+  bio: 'Bio description',
+  experience: 10,
+  rating: 5
 }
 ```
 
@@ -153,6 +195,7 @@ You can also deploy to:
 
 Here are some ideas to extend this starter:
 
+**E-Commerce Features:**
 - [ ] Shopping cart functionality
 - [ ] Product detail pages
 - [ ] User authentication
@@ -163,7 +206,25 @@ Here are some ideas to extend this starter:
 - [ ] Wishlist functionality
 - [ ] Backend API integration
 - [ ] Payment integration (Stripe, PayPal)
+
+**Salon Features:**
+- [ ] Real-time appointment availability
+- [ ] Calendar integration
+- [ ] Email/SMS confirmations
+- [ ] Customer account management
+- [ ] Loyalty program
+- [ ] Gift cards
+- [ ] Service packages and bundles
+- [ ] Online payment for bookings
+- [ ] Staff scheduling system
+- [ ] Customer reviews and ratings
+
+**Admin Features:**
 - [ ] Admin dashboard
+- [ ] Inventory management
+- [ ] Appointment management
+- [ ] Staff management
+- [ ] Analytics and reports
 
 ## Contributing
 
