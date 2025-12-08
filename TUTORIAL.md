@@ -279,9 +279,9 @@ DATABASE_URL=postgresql://admin:password123@localhost:5432/planetbeauty_dev
 # DB_PASSWORD=password123
 
 # Authentication & Security
-JWT_SECRET=8f3a9c2b7d1e4f6a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a
+JWT_SECRET=your-super-secret-jwt-key-here-replace-with-random-string
 JWT_EXPIRES_IN=7d
-SESSION_SECRET=1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b
+SESSION_SECRET=your-super-secret-session-key-here-replace-with-random-string
 BCRYPT_ROUNDS=10
 
 # Email Configuration
@@ -298,8 +298,8 @@ STRIPE_SECRET_KEY=sk_test_51AbcDefGhiJklMnoPqrStuvWxyz
 STRIPE_WEBHOOK_SECRET=whsec_AbcDefGhiJklMnoPqrStuvWxyz
 
 # Cloud Storage (AWS S3)
-AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
-AWS_SECRET_ACCESS_KEY=wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+AWS_ACCESS_KEY_ID=AKIA_YOUR_AWS_ACCESS_KEY_ID_HERE
+AWS_SECRET_ACCESS_KEY=your_aws_secret_access_key_here_replace_this
 AWS_REGION=us-east-1
 AWS_S3_BUCKET=planetbeauty-product-images
 
