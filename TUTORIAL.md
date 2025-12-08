@@ -70,7 +70,22 @@ Copy-Item .env.example .env
 
 ### Step 2: Understanding Required Environment Variables
 
-Below is a comprehensive list of environment variables you'll need to configure:
+Below is a comprehensive list of environment variables you'll need to configure.
+
+**How to Read This Section:**
+Each environment variable is documented in the following format:
+- **`VARIABLE_NAME`** - This is the exact name you'll use in your `.env` file (shown in bold with backticks)
+- **(Required)** or **(Optional)** - Indicates if the variable is mandatory
+- **Purpose** - What this variable does
+- **Example** - A sample value you can use as reference (replace with your actual values)
+
+**For example:** If you see **`PORT`** (Optional), you would add this line to your `.env` file:
+```
+PORT=3000
+```
+Where `PORT` is the variable name and `3000` is the value.
+
+---
 
 #### Database Configuration
 
