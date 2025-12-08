@@ -90,7 +90,6 @@ export default function ServicesPage() {
           {stylists.map((stylist) => (
             <StylistCard
               key={stylist.id}
-              id={stylist.id}
               name={stylist.name}
               title={stylist.title}
               specialties={stylist.specialties}

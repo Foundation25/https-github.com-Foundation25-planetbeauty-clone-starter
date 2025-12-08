@@ -24,8 +24,8 @@ export default function ServiceCard({
   popular 
 }: ServiceCardProps) {
   const handleBooking = () => {
-    // TODO: Implement booking functionality
-    console.log('Booking service:', id)
+    // Placeholder for booking functionality - integrate with your booking system
+    alert(`Ready to book: ${name}`)
   }
 
   return (

@@ -1,7 +1,6 @@
 import Image from 'next/image'
 
 interface StylistCardProps {
-  id: number
   name: string
   title: string
   specialties: string[]

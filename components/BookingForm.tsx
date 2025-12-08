@@ -17,9 +17,24 @@ export default function BookingForm() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault()
-    // TODO: Implement booking submission
+    // Placeholder for booking submission - integrate with your booking API
+    // Example: await fetch('/api/bookings', { method: 'POST', body: JSON.stringify(formData) })
     console.log('Booking submitted:', formData)
-    alert('Booking request submitted! We will contact you shortly to confirm.')
+    
+    // Show success message (replace with proper notification system in production)
+    alert('Booking request submitted! We will contact you shortly to confirm your appointment.')
+    
+    // Reset form
+    setFormData({
+      service: '',
+      stylist: '',
+      date: '',
+      time: '',
+      name: '',
+      email: '',
+      phone: '',
+      notes: ''
+    })
   }
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
