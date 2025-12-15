@@ -10,6 +10,7 @@ A comprehensive beauty e-commerce platform with integrated salon booking system,
 - **📖 [Complete Tutorial](TUTORIAL.md)** - Step-by-step usage instructions
 - **📐 [Architecture Overview](ARCHITECTURE.md)** - System design and data flow
 - **📝 [Implementation Summary](IMPLEMENTATION_SUMMARY.md)** - Technical details
+- **🏪 [POS System Design](POS_SYSTEM_DESIGN.md)** - Point of Sale system proposal
 
 ---
 
@@ -216,6 +217,7 @@ The application is fully responsive and optimized for:
 
 ## 🎯 Future Enhancements
 
+### E-commerce Platform
 - [ ] User authentication and profiles
 - [ ] Shopping cart with persistent storage
 - [ ] Complete checkout flow with Stripe integration
@@ -230,6 +232,18 @@ The application is fully responsive and optimized for:
 - [ ] Social media integration
 - [ ] Product recommendations
 - [ ] Live chat support
+
+### Point of Sale System
+- [ ] Desktop POS application (Electron)
+- [ ] Barcode scanning and receipt printing
+- [ ] Cash drawer and payment integration
+- [ ] Multi-location inventory sync
+- [ ] Employee management and permissions
+- [ ] Salon appointment check-in
+- [ ] Offline mode support
+- [ ] Comprehensive reporting and analytics
+
+See [POS_SYSTEM_DESIGN.md](POS_SYSTEM_DESIGN.md) for complete design specification.
 
 ## 🤝 Contributing
 
